@@ -1,0 +1,79 @@
+Numpy
+what is Numpy?
+Numpy stands for numerical Python
+it is a python libarary used for numerical and mathematical opeartions
+widely used in:
+  data science
+  machibe learning
+  data analytics 
+  scientific computing
+
+  it supports fast opeartions on large collections of numbers
+  its main data structyre is called as Array (ndarray).
+
+  IPORTANT ARRAY PROPERTIES
+  print(a.ndim)
+  print(a.shape)
+  print(a.size)
+  print(a.dtype)
+
+
+  PANDAS
+  what is pandas?
+  pandas is a python libarary built on top of Numpy
+  widely used in:
+     data science
+     machine learning
+     data analytics
+
+     the  name comes from Panel Data
+     Used to import,display,manipulate and export data.
+     Think of pandas as Microsoft excel inside Python
+
+     Series                          DataFrame
+     1D (one Dimessional)            2D(Two dimesnional)
+     Single column of data           Rows and column
+     Has labels (index)              Has row and column labels
+
+
+     DataFrame
+     Dsiplay complete DataFrame
+     df.to_string()
+
+     MATPLOTLIB
+     Matplotlibe is a python libarary used to create visualization such as:
+
+     line charts
+     bar charts
+     plt.plot()
+     plt.title()
+     plt.ylabel()
+     plt.xlable()
+     plt.show()
+
+     Seaborn
+     it provides a simpler way to create attractive statistical charts
+
+     2. why do we use seaborn?
+
+     to visualize  relationship between features
+     to understand data distribution
+     to idebtufy outliers
+     to visualize correlation
+
+     GIT and GITHUB
+     what is version control
+     version control system(VCS) is a system that records changes to files over time,
+      so you can recall specific version later
+
+      GIT
+      git is distributed version control system
+      git is version control system used to keep track of changes made in your code
+     
+
+
+     GIT                      GITHUB
+     installed locally       Hosted in the cloud
+     first released in 2005  company launched in 2008
+     maintained by linux     purchased in 2018 by  Microsoft
+     focused on verrsion control  centrlized source code

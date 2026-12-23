@@ -1,0 +1,36 @@
+unit is <=200 charge is 0.5
+unit is<=400 charge 0.65+100 extra
+unit is <=600 0.80+200
+else 125+425
+
+
+list is a collection of items stored in a single variable
+
+what is Artificial intelligence:
+==>Artificial intelligence is the broader field of creating  machines and computer systems that can perform tasks that noramally requires human intelligence
+
+
+Example:
+playing chess like a human
+understanding human speech
+
+Machine Learning:
+==> Machine learning is subset of Artificial intelligence
+
+it allows computers to learn patterns from data and use those patterns to make predications or decisions.
+example;
+Youtube video recommendation
+Gmail spam detection
+Predicting house prices
+
+
+Deep Learning:
+==> Deep Learning is about of Machine Learning
+it uses artificial neural networks with multiple  layers to learn complex patterns from large amounts of data
+
+Examples:
+Face recogonizaion on smartphones
+speech recogonization
+image classification
+selfdriving car version
+generative AI system such as ChatGPT
